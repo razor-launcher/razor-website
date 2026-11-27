@@ -116,3 +116,21 @@ body{background:#050d18;background-image:linear-gradient(rgba(120,200,255,.025) 
 .footer-brand img{border:2px solid #2a6796;border-radius:3px}
 @media(max-width:760px){.hero h1{font-size:40px}.floating-actions{width:100%}.floating-button,.social-button{font-size:9px}}
 
+/* Readability pass: small labels and numbers use a clear face. */
+.main-nav a,.header-links a{font-family:'Segoe UI',Arial,sans-serif;font-size:13px;font-weight:650;letter-spacing:.01em}
+.discord span{font-family:'DM Mono',monospace;font-size:10px}
+.hero-meta,.hero-caption,.section-foot,.footer-tagline,.site-footer small,.footer-social a,
+.photo-index,.skin-steps b,.skin-steps span,.inline-link,.card-top,.edition-name small,
+.fps-number span,.fps-range,.benchmark-note,.comparison-header,.comparison-footer{
+  font-family:'DM Mono','Segoe UI',monospace;letter-spacing:.04em
+}
+.hero-meta{font-size:11px}
+.hero-caption{font-size:11px}
+.section-foot{font-size:11px}
+.card-top{font-size:10px}
+.comparison-header,.comparison-footer{font-size:10.5px}
+.edition-name b{font-family:'Segoe UI',Arial,sans-serif;font-size:13px}
+.fps-number strong{font-size:clamp(34px,4vw,52px)}
+.footer-tagline,.site-footer small,.footer-social a{font-size:10px}
+.button,.floating-button,.social-button,.download-button{font-size:12px}
+
