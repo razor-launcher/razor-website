@@ -45,3 +45,74 @@
 
 @media(min-width:901px){.hero h1 span{white-space:nowrap}}
 
+/* ==========================================================================
+   V4 - MILLIDA-INSPIRED PIXEL SITE (blue / cyan / dark)
+   ========================================================================== */
+@font-face{font-family:'Pixelify';src:url('../assets/pixelify-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Pixelify';src:url('../assets/pixelify-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--bg:#050d18;--panel:#0b1d33;--text:#eaf7ff;--muted:#9bb9d4;--line:#123a5c;--blue:#2f9bff;--cyan:#49dcff}
+body{background:#050d18;background-image:linear-gradient(rgba(120,200,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(120,200,255,.025) 1px,transparent 1px),radial-gradient(900px 600px at 70% 0%,rgba(40,145,255,.2),transparent 65%);background-size:24px 24px,24px 24px,cover}
+.site-header{height:72px;padding:0 max(5vw,24px);border-bottom:2px solid #0a2036;background:rgba(5,16,30,.96)}
+.brand{font-family:'Pixelify',sans-serif;font-size:18px;letter-spacing:.2em}
+.brand img{width:38px;height:38px;border:2px solid #2a6796;border-radius:3px}
+.main-nav a,.header-links a{font-family:'Pixelify',sans-serif;font-size:12px;color:#a9c9e4}
+.main-nav a:hover,.header-links a:hover{color:#6fdcff}
+.discord span{border:2px solid #123a5c;border-radius:2px;color:#8fb5d4;font-family:'Pixelify',sans-serif}
+.telegram b{color:var(--cyan)}
+.button,.floating-button,.social-button,.download-button{font-family:'Pixelify',sans-serif!important;border-radius:3px!important;border:2px solid #082038!important;box-shadow:0 4px 0 rgba(2,9,18,.85);text-transform:uppercase;letter-spacing:.04em}
+.button:hover{transform:translateY(-2px)}
+.button-primary,.download-button{background:linear-gradient(180deg,#45aaff,#1f7cdb);border-color:#0d3457!important;color:#fff;text-shadow:1px 2px 0 rgba(5,30,60,.7)}
+.button-primary:hover,.download-button:hover{background:linear-gradient(180deg,#5cbaff,#2389e8);box-shadow:0 6px 0 rgba(2,9,18,.9),0 0 22px rgba(52,164,255,.35)}
+.button-quiet{background:#0d2a48;border-color:#0a2339!important;color:#d9efff}
+.hero{background:#061527}
+.hero-photo{background-image:linear-gradient(90deg,rgba(4,13,26,.94) 0%,rgba(5,22,42,.74) 44%,rgba(5,20,38,.38) 100%),repeating-conic-gradient(from 0deg at 72% 45%,rgba(60,170,255,.1) 0 8deg,transparent 8deg 16deg),url('../assets/world-sunset.jpg');background-position:center,center,center 53%}
+.eyebrow,.section-kicker{font-family:'Pixelify',sans-serif;font-size:12px;color:#7fdcff;text-shadow:2px 2px 0 rgba(2,9,18,.7)}
+.eyebrow-line{background:var(--cyan);height:2px;width:30px}
+.hero h1,.section-heading h2,.skins-copy h2,.rust-top h2,.closing-copy h2{font-family:'Pixelify',sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.02;text-shadow:4px 4px 0 rgba(2,9,18,.8)}
+.hero h1{font-size:clamp(46px,6.4vw,86px)}
+.section-heading h2,.skins-copy h2,.rust-top h2,.closing-copy h2{font-size:clamp(40px,5vw,72px)}
+.hero h1 span,.section-heading h2 em,.skins-copy h2 em,.rust-top h2 em,.closing-copy h2 em{color:#5fd6ff}
+.hero-description,.section-heading>p,.skins-copy>p,.rust-top>p{color:#b9d6ee;font-family:Manrope,Arial,sans-serif}
+.hero-meta,.hero-caption{font-family:'Pixelify',sans-serif;color:#8fb5d4}
+.hero-meta span{border:2px solid #123a5c;background:rgba(6,22,40,.7);padding:4px 8px;border-radius:2px}
+.intro-strip{background:#07182a;border-top:2px solid #0a2036;border-bottom:2px solid #0a2036;font-family:'Pixelify',sans-serif;color:#8fc2e8}
+.intro-strip b{color:var(--cyan)}
+.section{padding:100px max(5vw,24px)}
+.section-kicker{color:#6fd0ff}
+.library-grid{gap:18px}
+.library-card{border:2px solid #0a2339!important;border-radius:3px!important;box-shadow:0 6px 0 rgba(2,9,18,.8);background:#0a1c30;overflow:hidden}
+.library-card:hover{transform:translateY(-3px);border-color:#2a6796!important}
+.library-card img{filter:saturate(.95) contrast(1.05)}
+.card-top,.card-copy h3{font-family:'Pixelify',sans-serif;color:#dff2ff}
+.card-copy h3{font-size:22px;text-shadow:2px 2px 0 rgba(2,9,18,.8)}
+.card-copy p{color:#9bb9d4;font-family:Manrope,Arial,sans-serif}
+.section-foot{font-family:'Pixelify',sans-serif;color:#8fb5d4;border-top:2px solid #123a5c}
+.skins-section{background:#07182a;border-top:2px solid #0a2036;border-bottom:2px solid #0a2036}
+.skins-photo img{filter:saturate(.75) contrast(1.05)}
+.skins-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,36,.25),rgba(4,14,28,.7))}
+.photo-index,.skin-steps b,.skin-steps span,.inline-link{font-family:'Pixelify',sans-serif;color:#bfe4ff}
+.skin-steps{border-top:2px solid #123a5c;border-bottom:2px solid #123a5c}
+.comparison{border:2px solid #0a2339!important;border-radius:3px!important;box-shadow:0 6px 0 rgba(2,9,18,.8);background:#081a2e}
+.comparison-header,.comparison-footer{font-family:'Pixelify',sans-serif;color:#8fb5d4;border-bottom:2px solid #123a5c}
+.compare-line{border-top:2px solid #123a5c}
+.edition-symbol{border:2px solid #2a6796!important;color:#7fdcff;border-radius:2px!important;font-family:'Pixelify',sans-serif}
+.edition-name b,.edition-name small,.fps-number span,.fps-range,.benchmark-note{font-family:'Pixelify',sans-serif}
+.fps-number strong{font-family:'Pixelify',sans-serif;color:#eaf7ff;text-shadow:3px 3px 0 rgba(2,9,18,.8)}
+.rust-line .fps-number strong{color:#6fdcff}
+.fps-meter{background:#0a2339;border:2px solid #06182b;border-radius:0!important}
+.fps-meter i{background:#49dcff}
+.java-line .fps-meter i{background:#7193b3}
+.comparison-footer{border-top:2px solid #123a5c}
+.comparison-footer span:first-child{color:#6fdcff}
+.closing-section{background:#061527}
+.closing-image{background-image:linear-gradient(90deg,rgba(5,15,30,.93),rgba(5,20,38,.5)),url('../assets/world-rays.jpg');filter:saturate(.85)}
+.floating-actions{border:2px solid #0a2339;border-radius:3px!important;background:rgba(6,22,40,.92);box-shadow:0 5px 0 rgba(2,9,18,.8);backdrop-filter:none}
+.floating-button,.social-button{border-radius:3px!important;background:#0d2a48;border-color:#0a2339!important;color:#dff2ff}
+.floating-button:hover,.social-button:hover{background:#174b7d;border-color:#2a6796!important}
+.closing-number{color:rgba(90,190,255,.08);font-family:'Pixelify',sans-serif}
+.site-footer{background:#050f1c;border-top:2px solid #0a2036}
+.footer-tagline,.site-footer small,.footer-social a{font-family:'Pixelify',sans-serif;color:#7fa5c4}
+.footer-brand{font-family:'Pixelify',sans-serif}
+.footer-brand img{border:2px solid #2a6796;border-radius:3px}
+@media(max-width:760px){.hero h1{font-size:40px}.floating-actions{width:100%}.floating-button,.social-button{font-size:9px}}
+
