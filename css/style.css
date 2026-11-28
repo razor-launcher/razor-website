@@ -48,8 +48,8 @@
 /* ==========================================================================
    V4 - MILLIDA-INSPIRED PIXEL SITE (blue / cyan / dark)
    ========================================================================== */
-@font-face{font-family:'Pixelify';src:url('../assets/pixelify-regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'Pixelify';src:url('../assets/pixelify-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Pixelify';src:url('../assets/pixel-ui.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Pixelify';src:url('../assets/pixel-ui.woff2') format('woff2');font-weight:700;font-display:swap}
 :root{--bg:#050d18;--panel:#0b1d33;--text:#eaf7ff;--muted:#9bb9d4;--line:#123a5c;--blue:#2f9bff;--cyan:#49dcff}
 body{background:#050d18;background-image:linear-gradient(rgba(120,200,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(120,200,255,.025) 1px,transparent 1px),radial-gradient(900px 600px at 70% 0%,rgba(40,145,255,.2),transparent 65%);background-size:24px 24px,24px 24px,cover}
 .site-header{height:72px;padding:0 max(5vw,24px);border-bottom:2px solid #0a2036;background:rgba(5,16,30,.96)}
