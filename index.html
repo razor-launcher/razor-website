@@ -15,7 +15,7 @@
   <header class="site-header">
     <a class="brand" href="#top" aria-label="RAZOR — на главную"><img src="assets/razor-logo.png" alt=""><span>RAZOR</span></a>
     <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
-      <a href="#library">Возможности</a><a href="#skins">Скины</a><a href="#rust">Rust Edition</a>
+      <a href="#library">Возможности</a><a href="#skins">Скины</a><a href="#mods">Rust Edition</a>
     </nav>
     <div class="header-links"><a class="discord" href="https://discord.gg/Y87mGaRDAg" target="_blank" rel="noopener">Discord <span>↗</span></a><a class="telegram" href="https://t.me/RazorLauncher" target="_blank" rel="noopener">Telegram <b>↗</b></a></div>
     <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav"><i></i><i></i></button>
@@ -75,28 +75,22 @@
       </div>
     </section>
 
-    <section class="rust-section section" id="rust">
-      <div class="rust-top">
-        <div><div class="section-kicker">03 — PERFORMANCE UPDATE</div><h2>JAVA ИЛИ<br><em>RUST?</em></h2></div>
-        <p>В RAZOR доступны два варианта запуска. Привычная Java Edition и Rust Edition — альтернативная сборка с акцентом на производительность.</p>
+    <section class="mods-section section" id="mods">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 — MODS</div><h2>МОДОВ<br><em>БУДЕТ МНОГО.</em></h2></div>
+        <p>Сотни тысяч модов, ресурспаков и шейдеров ждут тебя. В Razor они ставятся в пару кликов и аккуратно уживаются в одной сборке.</p>
       </div>
-      <div class="comparison">
-        <div class="comparison-header"><span>СРАВНЕНИЕ ПРОИЗВОДИТЕЛЬНОСТИ</span><span class="demo-label"><i></i> ДЕМО-РЕЖИМ</span></div>
-        <div class="compare-line rust-line">
-          <div class="edition-name"><span class="edition-symbol">R</span><div><b>RUST EDITION</b><small>RAZOR PERFORMANCE BUILD</small></div></div>
-          <div class="fps-number"><strong id="rustFps">200</strong><span>FPS</span></div>
-          <div class="fps-meter"><i id="rustMeter"></i></div>
-          <div class="fps-range">199—203</div>
-        </div>
-        <div class="compare-line java-line">
-          <div class="edition-name"><span class="edition-symbol">J</span><div><b>JAVA EDITION</b><small>STANDARD JAVA BUILD</small></div></div>
-          <div class="fps-number"><strong id="javaFps">70</strong><span>FPS</span></div>
-          <div class="fps-meter"><i id="javaMeter"></i></div>
-          <div class="fps-range">68—72</div>
-        </div>
-        <div class="comparison-footer"><span>ДО 3× В ЭТОМ ПРИМЕРЕ</span><span>199–203 FPS / 68–72 FPS</span></div>
+      <div class="mods-stats">
+        <div><b>100 000+</b><span>модов и сборок</span></div>
+        <div><b>4</b><span>загрузчика</span></div>
+        <div><b>1 клик</b><span>на установку</span></div>
       </div>
-      <p class="benchmark-note">* FPS здесь — демонстрационная анимация, а не результат независимого тестирования. Реальная производительность зависит от компьютера, настроек и игровой сцены. Для подтверждения преимущества нужны замеры в одинаковых условиях.</p>
+      <div class="mods-grid">
+        <article class="mod-card"><div class="mod-card-art" style="background-image:url('../assets/world-forest.webp')"></div><div class="mod-card-body"><span class="mod-tag">ОПТИМИЗАЦИЯ</span><h3>Sodium</h3><p>Быстрее загрузка, ровнее FPS, меньше просадок на больших сборках.</p></div></article>
+        <article class="mod-card"><div class="mod-card-art" style="background-image:url('../assets/world-rainbow.jpg')"></div><div class="mod-card-body"><span class="mod-tag">ШЕЙДЕРЫ</span><h3>Iris Shaders</h3><p>Красивый свет, тени и небо — без тормозов на обычном ПК.</p></div></article>
+        <article class="mod-card"><div class="mod-card-art" style="background-image:url('../assets/world-savanna.jpg')"></div><div class="mod-card-body"><span class="mod-tag">УДОБСТВО</span><h3>JourneyMap</h3><p>Карта мира прямо в браузере или на экране — заблудиться сложно.</p></div></article>
+      </div>
+      <p class="mods-note">Это лишь пара примеров. Дальше — тысячи модификаций, сборок и всего, что захочешь.</p>
     </section>
 
     <section class="closing-section">
